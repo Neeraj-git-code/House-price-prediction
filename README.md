@@ -1,71 +1,99 @@
 # 🏠 House Price Prediction
 
-A machine learning project for predicting house prices using regression techniques.  
-The notebook includes data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and evaluation of multiple models to find the best performer.
+A Machine Learning project that predicts house prices using various regression algorithms.  
+This project includes data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and performance comparison to identify the best predictive model.
 
 ---
 
-## 📌 Features
-- Data cleaning and preprocessing  
-- Exploratory Data Analysis (EDA) with visualizations  
-- Feature selection and engineering  
-- Multiple regression models (Linear Regression, Random Forest, etc.)  
-- Model evaluation using RMSE, MAE, and R²  
-- Comparison of model performance  
+## 📌 Project Highlights
+- Data Cleaning & Handling Missing Values  
+- Exploratory Data Analysis (EDA) with Visualizations  
+- Feature Selection & Engineering  
+- Implementation of Multiple Regression Models:
+  - Linear Regression  
+  - Random Forest Regressor  
+  - (Add other models if used)
+- Model Evaluation using:
+  - RMSE (Root Mean Squared Error)
+  - MAE (Mean Absolute Error)
+  - R² Score
+- Performance Comparison & Model Selection  
 
 ---
 
 ## 🛠️ Tech Stack
 - Python 3.x  
 - Jupyter Notebook  
-- NumPy, Pandas  
-- Matplotlib, Seaborn  
-- scikit-learn  
+- NumPy  
+- Pandas  
+- Matplotlib  
+- Seaborn  
+- Scikit-learn  
 
 ---
 
 ## 📂 Project Structure
+├── House_Price_Prediction.ipynb # Main ML notebook
+├── Dataset.csv # Dataset used for training
+├── requirements.txt # Required Python libraries (if added)
+└── README.md # Project documentation
 
-├── House_Price_Prediction.ipynb   # Main notebook
-├── data/                          # Dataset folder (add your dataset here)
-└── README.md                      # Documentation
+
+
 ---
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
-git clone https://github.com/your-username/house-price-prediction.git
-cd house-price-prediction
+### 1️⃣ Clone the Repository
+git clone https://github.com/Neeraj-git-code/House-price-prediction.git
 
-2. Install dependencies
+cd House-price-prediction
+
+
+### 2️⃣ Install Dependencies
+
+If `requirements.txt` is available:
 pip install -r requirements.txt
-If requirements.txt is not included, install manually:
-pip install numpy pandas matplotlib seaborn scikit-learn
 
-4. Run the notebook
+
+Otherwise install manually:
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+
+
+### 3️⃣ Run the Notebook
 jupyter notebook House_Price_Prediction.ipynb
 
-## 📊 Results
-Trained and compared multiple models
 
-Visualization of predicted vs actual prices
+---
 
-Key insights from EDA on important factors affecting prices
+## 📊 Results & Insights
+- Compared multiple regression models  
+- Evaluated performance using RMSE, MAE, and R²  
+- Visualized Actual vs Predicted Prices  
+- Identified key features influencing house prices  
 
-## 📈 Future Work
-Add deep learning models
+---
 
-Deploy as a web app (Flask/Django/Streamlit)
+## 📈 Future Improvements
+- Hyperparameter tuning for better accuracy  
+- Add Gradient Boosting / XGBoost models  
+- Deploy as a Web Application using:
+  - Streamlit  
+  - Flask  
+- Add model serialization (.pkl) for real-time prediction  
 
-Hyperparameter tuning for better accuracy
+---
 
-## 🤝 Contributing
-Contributions are welcome!
+## 🤝 Contributions
+Contributions and suggestions are welcome. Feel free to fork the repository and submit pull requests.
 
+---
 
 ## 📜 License
 This project is licensed under the MIT License.
 
-👨‍💻 Author
-Your Sai Siddhartha
-GitHub: siddhartha-coder
+---
+
+## 👨‍💻 Author
+**Neeraj R.V**  
+GitHub: https://github.com/Neeraj-git-code
